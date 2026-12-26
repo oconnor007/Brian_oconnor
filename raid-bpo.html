@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAID BPO</title>
+<meta name="claude:search" content="A one-page business website for RAID BPO. Visitors read about five services and prepare a service enquiry by email. Navy and teal layout with a header, service cards and an enquiry form.">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#13223a;--soft:#52627a;--line:#dbe2ec;--navy:#0f2547;--teal:#0d8a7c}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1422;--card:#142036;--ink:#e8eef8;--soft:#a5b3c9;--line:#27364f;--navy:#081227;--teal:#2bb8a6}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}a{color:var(--teal)}h1,h2,h3{line-height:1.2;margin:0 0 12px}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:0;border-radius:8px;padding:12px 20px;font:600 15px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border:1px solid var(--teal);color:var(--teal)}
+section{padding:56px 0}h2{font-size:28px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--navy);color:#fff}
+.nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{font-weight:800;font-size:22px}.nav a{color:#fff;text-decoration:none;margin-right:18px;font-size:15px}
+.hero{padding-top:56px;padding-bottom:72px}.hero h1{font-size:clamp(32px,6vw,52px);max-width:680px}
+.hero p{max-width:560px;color:#c7d5ea;font-size:18px;margin:0 0 28px}
+</style>
+<header>
+<div class="wrap nav"><span class="logo">RAID BPO</span>
+<nav><a href="#services">Services</a><a href="#enquiry">Enquiry</a><a href="#contact">Contact</a></nav></div>
+<div class="wrap hero"><h1>Business process support you can rely on</h1>
+<p>RAID BPO helps with your commercial, order and customer support work, so your team can focus on the business.</p>
+<a class="btn" href="#enquiry">Send a service enquiry</a></div>
+</header>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:22px}
+.svc p{color:var(--soft);margin:0 0 12px}
+.svc a{font-weight:600;text-decoration:none}
+</style>
+<section id="services"><div class="wrap"><h2>Our services</h2>
+<div class="grid">
+<div class="svc"><h3>Per BPO</h3><p>Outsourced process support shaped around your requirements.</p><a href="#enquiry" data-s="Per BPO">Enquire →</a></div>
+<div class="svc"><h3>Commercial</h3><p>Help with day-to-day commercial processes and documentation.</p><a href="#enquiry" data-s="Commercial">Enquire →</a></div>
+<div class="svc"><h3>PCR</h3><p>PCR process support. Tell us your scope and volume.</p><a href="#enquiry" data-s="PCR">Enquire →</a></div>
+<div class="svc"><h3>Order Acceptance</h3><p>Receiving, checking and confirming incoming orders.</p><a href="#enquiry" data-s="Order Acceptance">Enquire →</a></div>
+<div class="svc"><h3>Customer Support</h3><p>Answering customer questions and following up on requests.</p><a href="#enquiry" data-s="Customer Support">Enquire →</a></div>
+</div></div></section>
+<style>
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;gap:14px;max-width:640px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%}
+#out{display:none;border-top:1px solid var(--line);padding-top:14px}.row{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<section id="enquiry"><div class="wrap"><h2>Service enquiry</h2>
+<form id="f">
+<label>Name<input id="n" required></label>
+<label>Email<input id="e" type="email" required></label>
+<label>Phone (optional)<input id="p" type="tel"></label>
+<label>Service<select id="s" required><option value="">Choose a service</option><option>Per BPO</option><option>Commercial</option><option>PCR</option><option>Order Acceptance</option><option>Customer Support</option></select></label>
+<label>Message<textarea id="m" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send enquiry</button>
+<p id="res" role="status"></p>
+<div id="out"><p>Automatic sending did not work, so your enquiry is <strong>not sent yet</strong>. Please send it to san.reevabpo06@gmail.com.</p>
+<div class="row"><a class="btn" id="gm" target="_blank" rel="noopener">Open in Gmail</a><a class="btn alt" id="ml">Open email app</a><button class="btn alt" type="button" id="cp">Copy text</button></div>
+<p id="st" role="status"></p></div>
+</form></div></section>
+<style>footer{background:var(--navy);color:#fff;padding:36px 0}footer a{color:#7fe0d3}</style>
+<footer id="contact"><div class="wrap"><h3>Contact us</h3><p>Email: <a href="mailto:san.reevabpo06@gmail.com">san.reevabpo06@gmail.com</a></p><p>© RAID BPO</p></div></footer>
+<script>
+const $=i=>document.getElementById(i),TO="san.reevabpo06@gmail.com";let text="";
+document.querySelectorAll("[data-s]").forEach(a=>a.addEventListener("click",()=>{$("s").value=a.dataset.s}));
+$("f").addEventListener("submit",ev=>{ev.preventDefault();
+const sub="Service enquiry: "+$("s").value;
+text="Name: "+$("n").value+"\nEmail: "+$("e").value+"\nPhone: "+($("p").value||"-")+"\nService: "+$("s").value+"\n\n"+$("m").value;
+const q=encodeURIComponent;
+$("gm").href="https://mail.google.com/mail/?view=cm&fs=1&to="+TO+"&su="+q(sub)+"&body="+q(text);
+$("ml").href="mailto:"+TO+"?subject="+q(sub)+"&body="+q(text);
+$("out").style.display="none";$("st").textContent="";$("res").textContent="Sending…";
+const btn=ev.target.querySelector("[type=submit]");btn.disabled=true;
+fetch("https://formsubmit.co/ajax/"+TO,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+body:JSON.stringify({_subject:sub,name:$("n").value,email:$("e").value,phone:$("p").value||"-",service:$("s").value,message:$("m").value})})
+.then(r=>r.json().then(d=>{if(!r.ok||String(d.success)!=="true")throw 0}))
+.then(()=>{ev.target.reset();$("res").textContent="Thank you. Your enquiry has been sent."},
+()=>{$("res").textContent="";$("out").style.display="block"})
+.finally(()=>btn.disabled=false)});
+$("f").addEventListener("input",()=>{$("out").style.display="none";$("res").textContent=""});
+$("cp").addEventListener("click",()=>navigator.clipboard.writeText(text).then(()=>$("st").textContent="Copied.",()=>$("st").textContent="Could not copy. Please use one of the email buttons."));
+</script>
+</body>
+</html>
